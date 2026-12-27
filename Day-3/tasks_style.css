@@ -1,0 +1,100 @@
+@import url(
+  'https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap'
+);
+
+:root {
+    --brand: #483d8b;
+    --border: #000000;
+    --background: #ffffff;
+    --shadow: #808080;
+    --body-background: #faebd7;
+    --zebra: #add8e6;
+    --hover: #bc8f8f;
+    --complete-background: #dcfce7;
+    --complete-text: #166534;
+    --inprogress-background: #fef3c7;
+    --inprogress-text: #92400e;
+    --pending-background: #fee2e2;
+    --pending-text: #991b1b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--body-background);
+    font-family: "Poppins", sans-serif;
+}
+
+h1 {
+    color: var(--brand);
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 2px 2px var(--shadow);
+}
+
+h2 {
+    text-align: center;
+    font-weight: 600;
+}
+
+table {
+    border: 3px solid var(--border);
+    border-radius: 12px;
+    background-color: var(--background);
+    box-shadow: 2px 2px 3px var(--shadow);
+    margin: 10px auto;
+    padding: 10px;
+    border-spacing: 3px;
+    line-height: 1.5;
+}
+
+th {
+    background-color: var(--brand);
+    color: var(--background);
+    padding: 15px;
+    text-align: left;
+}
+td {
+    padding: 7px;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: var(--zebra);
+}
+
+tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+tbody tr:hover{
+    background-color: var(--hover);
+}
+
+.completed {
+    font-weight: 700;
+    background-color: var(--complete-background);
+    color: var(--complete-text);
+    border-radius: 15px;
+    padding: 5px;
+    text-align: center;
+}
+
+.in-progress {
+    font-weight: 700;
+    background-color: var(--inprogress-background);
+    color: var(--inprogress-text);
+    border-radius: 15px;
+    padding: 5px;
+    text-align: center;
+}
+
+.pending {
+    font-weight: 700;
+    background-color: var(--pending-background);
+    color: var(--pending-text);
+    border-radius: 15px;
+    padding: 5px;
+    text-align: center;
+}
