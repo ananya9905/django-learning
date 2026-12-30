@@ -5,14 +5,11 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Box Modelling</title>
         <style>
-            * {
-                box-sizing: border-box;
-            }
-
             :root {
                 --body-background: #fff8dc;
                 --box-background: #ff7f50;
                 --border: #2f4f4f;
+                --outline: #000000;
             }
             body {
                 background-color: var(--body-background);
@@ -26,21 +23,43 @@
                 margin: 40px;
             }
 
-            .box {
+            .box1 {
                 width: 300px;
                 min-height: 200px;
                 background-color: var(--box-background);
                 text-align: center;
                 padding: 20px 30px;
                 margin: 100px auto;
+                outline: 3px dashed var(--outline);
+                outline-offset: 3px;
                 border: 5px solid var(--border);
                 border-radius: 20px;
+                box-sizing: border-box;
+            }
+
+            .box2 {
+                width: 300px;
+                min-height: 200px;
+                background-color: var(--box-background);
+                text-align: center;
+                padding: 20px 30px;
+                margin: 100px auto;
+                outline: 3px dashed var(--outline);
+                outline-offset: 3px;
+                border: 5px solid var(--border);
+                border-radius: 20px;
+                box-sizing: content-box;
             }
         </style>
     </head>
      <body>
         <h1>Box Modelling</h1>
-        <div class="box">
+        <div class="box1">
+            <h2>Hello!</h2>
+            <p>This box demonstrates padding, border and margin.</p>
+        </div>
+
+        <div class="box2">
             <h2>Hello!</h2>
             <p>This box demonstrates padding, border and margin.</p>
         </div>

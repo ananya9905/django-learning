@@ -72,29 +72,23 @@ tbody tr:hover{
     background-color: var(--hover);
 }
 
-.completed {
+.badge {
     font-weight: 700;
-    background-color: var(--complete-background);
-    color: var(--complete-text);
     border-radius: 15px;
     padding: 5px;
-    text-align: center;
+    display: inline-block;
+}
+.completed {
+    background-color: var(--complete-background);
+    color: var(--complete-text);
 }
 
 .in-progress {
-    font-weight: 700;
     background-color: var(--inprogress-background);
     color: var(--inprogress-text);
-    border-radius: 15px;
-    padding: 5px;
-    text-align: center;
 }
 
 .pending {
-    font-weight: 700;
     background-color: var(--pending-background);
     color: var(--pending-text);
-    border-radius: 15px;
-    padding: 5px;
-    text-align: center;
 }
